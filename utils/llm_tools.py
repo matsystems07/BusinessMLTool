@@ -45,7 +45,7 @@ def generate_response(prompt: str, history: List[Dict] = None, max_tokens: int =
         messages.append({"role": "user", "content": prompt})
 
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-120b",
             messages=messages,
             temperature=0.7,
             max_tokens=max_tokens
